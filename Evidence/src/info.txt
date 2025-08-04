@@ -1,0 +1,10 @@
+jpackage ^
+  --name MyJavaFXApp ^
+  --input out ^
+  --main-jar MyApp.jar ^
+  --main-class Main ^
+  --module-path "D:\javafx-sdk-21.0.2\lib" ^
+  --add-modules javafx.controls,javafx.fxml ^
+  --type exe
+📌 You’ll need to build a .jar first, then use jpackage.
+
